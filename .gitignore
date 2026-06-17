@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Test reports
+test_reports/
+*.html
+*.json
+
+# Playwright
+playwright/.cache/
