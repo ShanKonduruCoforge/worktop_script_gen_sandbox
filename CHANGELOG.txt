@@ -1,0 +1,20 @@
+# CHANGELOG — Worktop Script Generator
+This file tracks all additions and modifications made by the automated script generation agent.
+Each entry is appended when a test case is processed.
+
+[2026-06-23T10:40:00Z] Test Case: shopify_tc001_2306 — Catalog Navigation Performance Test
+  What was added:
+    - conftest.py: Base Playwright fixtures (browser_context_args, base_url)
+    - pytest.ini: pytest configuration with chromium browser and tracing
+    - pages/home_page.py: HomePage class with navigate() and click_catalog_link() methods
+    - pages/catalog_page.py: CatalogPage class with wait_for_page_load() and verify_page_loaded() methods
+    - tests/test_catalog_navigation.py: test_catalog_navigation_performance() function
+    - page_locators/step_001.json: Navigation step locator metadata
+    - page_locators/step_002.json: Locate Catalog link locator metadata
+    - page_locators/step_003.json: Click Catalog link locator metadata
+  Why it was necessary:
+    - This is the first test case in a new repository with no existing Playwright structure
+    - Implements end-to-end navigation test with performance timing measurement
+    - Captures real DOM selectors observed during live walkthrough (CSS selector: a[href="/collections/all"])
+    - Page Object Model pattern enables reusable components for future tests
+  Files changed: conftest.py, pytest.ini, pages/home_page.py, pages/catalog_page.py, tests/test_catalog_navigation.py, page_locators/step_001.json, page_locators/step_002.json, page_locators/step_003.json
