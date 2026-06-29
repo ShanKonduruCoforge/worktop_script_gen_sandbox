@@ -1,0 +1,11 @@
+{
+  "step_number": 14,
+  "action": "verify",
+  "description": "Verify Striped Top displays price as 50.00",
+  "selector": "a[href*=\"striped-top\"] h4",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Price displays £50.00 correctly",
+  "screenshot_file": "step_014_striped_top_price.png"
+}

@@ -1,0 +1,11 @@
+{
+  "step_number": 6,
+  "action": "verify",
+  "description": "Verify Grey Jacket price is right-aligned",
+  "selector": "a[href*=\"grey-jacket\"] h4",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Price found - actual text-align is 'center', not 'right' as expected",
+  "screenshot_file": "step_006_grey_jacket_price_align.png"
+}

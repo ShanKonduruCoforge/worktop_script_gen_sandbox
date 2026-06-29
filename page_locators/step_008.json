@@ -1,0 +1,11 @@
+{
+  "step_number": 8,
+  "action": "verify",
+  "description": "Locate the product 'Noir Jacket' in the product listings",
+  "selector": "a[href*=\"noir-jacket\"]",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Noir Jacket product found and visible",
+  "screenshot_file": "step_008_noir_jacket_located.png"
+}
