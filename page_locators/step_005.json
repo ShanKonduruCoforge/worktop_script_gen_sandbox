@@ -1,0 +1,11 @@
+{
+  "step_number": 5,
+  "action": "verify",
+  "description": "Verify Grey Jacket product name is left-aligned",
+  "selector": "a[href='/collections/all/products/grey-jacket'] h3",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "DISCREPANCY: Grey Jacket name is CENTER-aligned, not left-aligned. CSS text-align: center",
+  "screenshot_file": "step_005_verify_grey_jacket_name_alignment.png"
+}

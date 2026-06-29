@@ -1,0 +1,11 @@
+{
+  "step_number": 13,
+  "action": "verify",
+  "description": "Locate the product 'Striped Top' in the product listings",
+  "selector": "a[href='/collections/all/products/striped-top']",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Striped Top product found successfully in catalog",
+  "screenshot_file": "step_013_locate_striped_top.png"
+}

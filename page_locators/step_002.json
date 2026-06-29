@@ -1,0 +1,11 @@
+{
+  "step_number": 2,
+  "action": "verify",
+  "description": "Wait for all products to load on the page",
+  "selector": "a[href^='/collections/all/products/']",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "All products rendered successfully. Found 7 products including Grey jacket, Noir jacket, and Striped top",
+  "screenshot_file": "step_002_products_loaded.png"
+}

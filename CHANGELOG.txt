@@ -1,0 +1,8 @@
+# CHANGELOG — Worktop Script Generator
+This file tracks all additions and modifications made by the automated script generation agent.
+Each entry is appended when a test case is processed.
+
+[2026-06-29T12:00:00Z] Test Case: shopify_tc003_2906v2 — Verify Catalog Product Display and Alignment
+  What was added: Created complete Playwright test structure including CatalogPage class with methods for product verification (navigate, get_product_link, get_product_name, get_product_price, get_product_image, wait_for_products_loaded, get_text_alignment, is_image_centered). Test function test_catalog_product_display_verification verifies 3 products (Grey Jacket, Noir Jacket, Striped Top) with price display and alignment checks. Created 17 page_locator JSON files capturing real DOM selectors from live walkthrough.
+  Why it was necessary: No existing test structure found in repository. Test case requires verification of product catalog display including prices (£55.00, £60.00, £50.00) and CSS alignment properties (text-align). Live walkthrough revealed actual catalog URL is /collections/all (not /catalog as specified) and all text elements are center-aligned (not left/right as expected in requirements). Page Object Model separates locator logic from test assertions enabling maintainable test code.
+  Files changed: conftest.py, pytest.ini, pages/catalog_page.py, tests/test_catalog.py, page_locators/step_001.json through step_017.json, CHANGELOG.txt

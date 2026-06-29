@@ -1,0 +1,11 @@
+{
+  "step_number": 16,
+  "action": "verify",
+  "description": "Verify Striped Top price is right-aligned",
+  "selector": "a[href='/collections/all/products/striped-top'] h4",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "DISCREPANCY: Striped Top price is CENTER-aligned, not right-aligned. CSS text-align: center",
+  "screenshot_file": "step_016_verify_striped_top_price_alignment.png"
+}
