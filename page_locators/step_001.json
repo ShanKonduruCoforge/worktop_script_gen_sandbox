@@ -1,0 +1,11 @@
+{
+  "step_number": 1,
+  "action": "navigate",
+  "description": "Navigate to the homepage at https://sauce-demo.myshopify.com/",
+  "selector": "N/A - navigation action",
+  "selector_type": "navigate",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Homepage loaded successfully with title 'Sauce Demo'",
+  "screenshot_file": "step_001_navigate_homepage.png"
+}

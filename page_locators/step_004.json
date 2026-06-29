@@ -1,0 +1,11 @@
+{
+  "step_number": 4,
+  "action": "verify",
+  "description": "Wait for the Catalog page to load completely and verify navigation time",
+  "selector": "h1:has-text(\"Products\")",
+  "selector_type": "text",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Catalog page loaded with product listings visible - Products heading found",
+  "screenshot_file": "step_004_catalog_page_loaded.png"
+}
