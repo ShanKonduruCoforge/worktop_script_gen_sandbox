@@ -1,0 +1,11 @@
+{
+  "step_number": 1,
+  "action": "navigate",
+  "description": "Navigate directly to the Catalog page at https://sauce-demo.myshopify.com/catalog",
+  "selector": "body",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Navigation successful to /collections/all URL (catalog redirects to /collections/all)",
+  "screenshot_file": "step_001_navigate.png"
+}

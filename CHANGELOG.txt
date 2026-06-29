@@ -1,0 +1,8 @@
+# CHANGELOG — Worktop Script Generator
+This file tracks all additions and modifications made by the automated script generation agent.
+Each entry is appended when a test case is processed.
+
+[2026-06-29T12:20:00Z] Test Case: shopify_tc002_2906v1 — Verify catalog page displays products correctly
+  What was added: Created complete Playwright test structure with conftest.py (browser fixtures), pytest.ini (test configuration), pages/catalog_page.py (CatalogPage class with methods for navigation, product verification, grid layout check, and element queries), tests/test_catalog.py (test_catalog_product_display function with 7 steps and corresponding assertions), and page_locators/ directory with 7 JSON files documenting each step's selector and validation
+  Why it was necessary: Fresh repository with no existing test automation; established Page Object Model structure for catalog page verification test covering URL navigation, page load state, product visibility, grid layout, product names, images, and price display in GBP format
+  Files changed: conftest.py, pytest.ini, pages/catalog_page.py, tests/test_catalog.py, page_locators/step_001.json, page_locators/step_002.json, page_locators/step_003.json, page_locators/step_004.json, page_locators/step_005.json, page_locators/step_006.json, page_locators/step_007.json

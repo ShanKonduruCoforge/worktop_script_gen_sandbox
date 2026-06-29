@@ -1,0 +1,11 @@
+{
+  "step_number": 7,
+  "action": "verify",
+  "description": "Verify that each product displays price information",
+  "selector": "a[href*='/collections/all/products/'] h4",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Product prices visible in GBP format (e.g., '£45.00', '£39.99', '£55.00')",
+  "screenshot_file": "step_007_product_price.png"
+}

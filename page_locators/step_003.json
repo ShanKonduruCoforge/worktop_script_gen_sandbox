@@ -1,0 +1,11 @@
+{
+  "step_number": 3,
+  "action": "verify",
+  "description": "Verify that products are displayed on the page",
+  "selector": "a[href*='/collections/all/products/']",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Multiple product items found (7 products visible)",
+  "screenshot_file": "step_003_verify_products.png"
+}

@@ -1,0 +1,11 @@
+{
+  "step_number": 5,
+  "action": "verify",
+  "description": "Verify that each product displays product name",
+  "selector": "a[href*='/collections/all/products/'] h3",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Product names visible for all products (e.g., 'Black heels', 'Bronze sandals', 'Grey jacket')",
+  "screenshot_file": "step_005_product_name.png"
+}

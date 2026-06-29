@@ -1,0 +1,11 @@
+{
+  "step_number": 4,
+  "action": "verify",
+  "description": "Check if products are arranged in a grid or list format",
+  "selector": "a[href*='/collections/all/products/']",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Products are arranged in a 3-column grid layout",
+  "screenshot_file": "step_004_grid_layout.png"
+}

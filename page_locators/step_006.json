@@ -1,0 +1,11 @@
+{
+  "step_number": 6,
+  "action": "verify",
+  "description": "Verify that each product displays product image",
+  "selector": "a[href*='/collections/all/products/'] img",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Product images visible for all products with alt text matching product names",
+  "screenshot_file": "step_006_product_image.png"
+}
