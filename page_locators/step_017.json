@@ -1,0 +1,11 @@
+{
+  "step_number": 17,
+  "action": "verify",
+  "description": "Verify Striped Top image is centered above the name",
+  "selector": "a[href='/collections/all/products/striped-top'] img",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Striped Top image parent textAlign is 'center' (verified)",
+  "screenshot_file": "step_017_striped_top_image_align.png"
+}

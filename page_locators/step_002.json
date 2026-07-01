@@ -1,0 +1,11 @@
+{
+  "step_number": 2,
+  "action": "verify",
+  "description": "Wait for all products to load on the page",
+  "selector": "a[href*='/products/']",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "7 products found in catalog (Black heels, Bronze sandals, Brown Shades, Grey jacket, Noir jacket, Striped top, White sandals)",
+  "screenshot_file": "step_002_products_loaded.png"
+}

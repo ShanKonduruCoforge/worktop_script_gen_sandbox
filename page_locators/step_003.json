@@ -1,0 +1,11 @@
+{
+  "step_number": 3,
+  "action": "verify",
+  "description": "Locate the product 'Grey Jacket' in the product listings",
+  "selector": "a[href='/collections/all/products/grey-jacket']",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Grey Jacket product card located successfully",
+  "screenshot_file": "step_003_grey_jacket_located.png"
+}

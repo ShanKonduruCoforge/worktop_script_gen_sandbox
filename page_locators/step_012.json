@@ -1,0 +1,11 @@
+{
+  "step_number": 12,
+  "action": "verify",
+  "description": "Verify Noir Jacket image is centered above the name",
+  "selector": "a[href='/collections/all/products/noir-jacket'] img",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Noir Jacket image parent textAlign is 'center' (verified)",
+  "screenshot_file": "step_012_noir_jacket_image_align.png"
+}
