@@ -1,0 +1,11 @@
+{
+  "step_number": 5,
+  "action": "verify",
+  "description": "Wait for the Catalog page to load completely",
+  "selector": "h1",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Catalog page loaded successfully with 'Products' heading and product listings visible",
+  "screenshot_file": "step_004_catalog_loaded.png"
+}
