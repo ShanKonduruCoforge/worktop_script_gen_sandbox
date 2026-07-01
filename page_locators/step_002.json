@@ -1,0 +1,11 @@
+{
+  "step_number": 2,
+  "action": "verify",
+  "description": "Locate the 'Catalog' navigation link in the header menu",
+  "selector": "a[href='/collections/all']",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Catalog link found in navigation sidebar using role-based selector",
+  "screenshot_file": "step_002_locate_catalog_link.png"
+}

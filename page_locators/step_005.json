@@ -1,0 +1,11 @@
+{
+  "step_number": 5,
+  "action": "verify",
+  "description": "Wait for the Catalog page to load completely",
+  "selector": "role=heading[name='Products'][exact=true]",
+  "selector_type": "role",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Catalog page loaded with 'Products' heading and product listings visible",
+  "screenshot_file": "step_005_catalog_page_loaded.png"
+}

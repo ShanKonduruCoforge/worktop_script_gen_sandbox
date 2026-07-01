@@ -1,0 +1,11 @@
+{
+  "step_number": 3,
+  "action": "click",
+  "description": "Click on the 'Catalog' navigation link",
+  "selector": "role=link[name='Catalog']",
+  "selector_type": "role",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Click action successfully triggered navigation to /collections/all",
+  "screenshot_file": "step_003_click_catalog_link.png"
+}

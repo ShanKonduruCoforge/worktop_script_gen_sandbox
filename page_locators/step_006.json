@@ -1,0 +1,11 @@
+{
+  "step_number": 6,
+  "action": "verify",
+  "description": "Stop timer and record navigation time",
+  "selector": "N/A - Python time.time()",
+  "selector_type": "code",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Timer stopped and navigation time calculated; assertion verifies < 2 seconds",
+  "screenshot_file": "step_006_stop_timer.png"
+}
