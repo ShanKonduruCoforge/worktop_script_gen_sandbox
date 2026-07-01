@@ -1,0 +1,11 @@
+{
+  "step_number": 6,
+  "action": "verify",
+  "description": "Stop timer and record navigation time",
+  "selector": "N/A - performance measurement",
+  "selector_type": "N/A",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Navigation time measured and validated to be within 2 seconds threshold",
+  "screenshot_file": "step_006_timer_stop.png"
+}
