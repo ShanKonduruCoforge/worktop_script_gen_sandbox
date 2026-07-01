@@ -1,0 +1,16 @@
+# CHANGELOG — Worktop Script Generator
+This file tracks all additions and modifications made by the automated script generation agent.
+Each entry is appended when a test case is processed.
+
+[2026-07-01T09:10:00Z] Test Case: TC001_Catalog_Navigation_Performance — Catalog Navigation Performance Test
+  What was added: Created complete Playwright + pytest test suite from scratch including:
+    - conftest.py with base_url fixture and browser context configuration
+    - pytest.ini with chromium browser and tracing configuration
+    - pages/home_page.py with HomePage class (methods: navigate, click_catalog_link)
+    - pages/catalog_page.py with CatalogPage class (method: wait_for_products_visible)
+    - tests/test_catalog_navigation_performance.py with performance test measuring navigation time
+    - page_locators/step_001.json through step_006.json with selector metadata for each test step
+    - screenshots/ directory for test execution artifacts
+    - Updated README.md with installation instructions, environment variables, and usage guide
+  Why it was necessary: No existing Playwright test structure in repository. This test case measures catalog navigation performance and verifies page load completes within 2 seconds, filling coverage gap for performance testing of core navigation workflows.
+  Files changed: conftest.py, pytest.ini, pages/__init__.py, pages/home_page.py, pages/catalog_page.py, tests/__init__.py, tests/test_catalog_navigation_performance.py, page_locators/step_001.json, page_locators/step_002.json, page_locators/step_003.json, page_locators/step_004.json, page_locators/step_005.json, page_locators/step_006.json, README.md, CHANGELOG.txt
