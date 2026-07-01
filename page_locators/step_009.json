@@ -1,0 +1,11 @@
+{
+  "step_number": 9,
+  "action": "verify",
+  "description": "Verify Noir Jacket displays price as 60.00",
+  "selector": "a[href='/collections/all/products/noir-jacket'] h4",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Noir Jacket price element found with text £60.00",
+  "screenshot_file": "step_009_noir_jacket_price.png"
+}

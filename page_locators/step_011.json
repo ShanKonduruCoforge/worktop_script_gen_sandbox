@@ -1,0 +1,11 @@
+{
+  "step_number": 11,
+  "action": "verify",
+  "description": "Verify Noir Jacket price is right-aligned",
+  "selector": "a[href='/collections/all/products/noir-jacket'] h4",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Noir Jacket price element found - actual CSS text-align is 'center', not 'right' as expected",
+  "screenshot_file": "step_011_noir_jacket_price_align.png"
+}

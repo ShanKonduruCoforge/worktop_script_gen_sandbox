@@ -1,0 +1,11 @@
+{
+  "step_number": 1,
+  "action": "navigate",
+  "description": "Navigate to the Catalog page at application base URL/collections/all",
+  "selector": "/collections/all",
+  "selector_type": "url",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Navigation successful to catalog page",
+  "screenshot_file": "step_001_navigate.png"
+}

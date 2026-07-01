@@ -1,0 +1,11 @@
+{
+  "step_number": 4,
+  "action": "verify",
+  "description": "Verify Grey Jacket displays price as 55.00",
+  "selector": "a[href='/collections/all/products/grey-jacket'] h4",
+  "selector_type": "css",
+  "iframe_path": null,
+  "element_found": true,
+  "validation_note": "Grey Jacket price element found with text £55.00",
+  "screenshot_file": "step_004_grey_jacket_price.png"
+}
